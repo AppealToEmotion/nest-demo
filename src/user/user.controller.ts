@@ -36,7 +36,7 @@ export class UserController {
     return this.userService.findOne(id);
   }
 
-  @Patch(':id')
+  @Post(':id')
   update(
     @Param('id', { schema: userIdSchema }) id: number,
     @Body({ schema: updateUserSchema }) updateUserDto: UpdateUserDto,
