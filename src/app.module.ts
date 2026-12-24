@@ -5,6 +5,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
 import { UserModule } from './user/user.module.js';
+import { ContactModule } from './contact/contact.module.js';
 
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
@@ -31,6 +32,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     // then run `npx @nestjs/observe link` to write your key pair into .env.
 
     UserModule,
+    ContactModule,
   ],
   controllers: [AppController],
   providers: [AppService],

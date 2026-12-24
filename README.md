@@ -1,126 +1,103 @@
-<p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
-</p>
+# Nest-Demo
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
+基于 [Nest](https://github.com/nestjs/nest) 框架（TypeScript）构建的 CRM 客户关系管理后台服务。
 
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
-<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
-</p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
-
-## Description
-
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
-
-## Project setup
+## 项目初始化
 
 ```bash
 $ pnpm install
 ```
 
-## Compile and run the project
+## 编译并运行项目
 
 ```bash
-# development
+# 开发模式
 $ pnpm run start
 
-# watch mode
+# 监听模式（源码改动自动重启）
 $ pnpm run start:dev
 
-# production mode
+# 生产模式
 $ pnpm run start:prod
 ```
 
-## Run tests
+## 运行测试
 
 ```bash
-# unit tests
+# 单元测试
 $ pnpm run test
 
-# e2e tests
+# 端到端（e2e）测试
 $ pnpm run test:e2e
 
-# test coverage
+# 测试覆盖率
 $ pnpm run test:cov
 ```
 
-## Deployment
+## 部署
 
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
+当准备把 NestJS 应用部署到生产环境时，有几个关键步骤可以确保它以最高效率运行。更多信息请查看[部署文档](https://docs.nestjs.com/deployment)。
 
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
+如果你在寻找一个云端部署 NestJS 应用的平台，可以了解 [Mau](https://mau.nestjs.com)——我们在 AWS 上部署 NestJS 应用的官方平台。Mau 让部署变得简单快捷，只需几个简单步骤：
 
 ```bash
 $ pnpm install -g @nestjs/mau
 $ mau deploy
 ```
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+借助 Mau，你只需点击几下即可完成应用部署，从而把精力放在功能开发上，而不是基础设施管理。
 
-## Observability
+## 可观测性
 
-In production applications, observability is essential for understanding how your system behaves, detecting issues early, and maintaining reliable performance.
+在生产应用中，可观测性对于理解系统行为、及早发现问题、保持性能可靠至关重要。
 
-[NestJS Observe](https://observe.nestjs.com) automatically instruments your NestJS application, giving you deep visibility into your system with minimal setup:
+[NestJS Observe](https://observe.nestjs.com) 可自动为你的 NestJS 应用进行埋点，以极少的配置带来对系统的深度可视化能力：
 
-- **Distributed tracing:** Follow requests across services and understand how they flow through your system.
-- **Waterfall analysis:** Visualize request execution and identify slow operations, bottlenecks, and unexpected delays.
-- **Performance analysis:** Analyze application performance in real time and quickly pinpoint areas that need optimization.
-- **Metrics:** Track key application and infrastructure metrics to understand system health and performance trends.
-- **Logging:** Centralize and correlate logs with traces and other telemetry to make debugging easier.
-- **Error tracking:** Detect errors quickly and investigate their root causes with the surrounding context.
-- **SLA monitoring:** Track service-level objectives and identify when your application is approaching or exceeding defined thresholds.
-- **Alarms and alerts:** Set up alerts for critical errors, performance degradation, SLA violations, and other anomalies so your team can react quickly.
+- **分布式追踪：** 跨服务跟踪请求，理解它们如何在系统中流转。
+- **瀑布图分析：** 可视化请求执行过程，找出慢操作、瓶颈和意外延迟。
+- **性能分析：** 实时分析应用性能，快速定位需要优化的地方。
+- **指标：** 追踪关键的应用与基础设施指标，了解系统健康和性能趋势。
+- **日志：** 集中管理日志，并与追踪及其他遥测数据关联，让调试更轻松。
+- **错误追踪：** 快速发现错误，并结合上下文调查其根因。
+- **SLA 监控：** 跟踪服务等级目标，掌握应用何时接近或超出既定阈值。
+- **告警：** 针对严重错误、性能下降、SLA 违规等异常设置告警，让团队能够快速响应。
 
-This project is already instrumented. To connect it, run this and approve the code it prints at [observe.nestjs.com/link](https://observe.nestjs.com/link) - signing up for free if you have no account:
+本项目已完成埋点接入。要连接服务，请运行下面的命令，并在 [observe.nestjs.com/link](https://observe.nestjs.com/link) 批准它输出的代码（如果没有账号，可免费注册）：
 
 ```bash
 $ npx @nestjs/observe link
 ```
 
-It writes the app key and secret into `.env` and makes every `nest start` script (`start`, `start:dev`, `start:debug`) load it. In production, set `OBSERVE_APP_KEY` and `OBSERVE_APP_SECRET` in the environment instead.
+该命令会把 app key 和 secret 写入 `.env`，并让所有 `nest start` 脚本（`start`、`start:dev`、`start:debug`）自动加载它。在生产环境中，请改为在环境变量中设置 `OBSERVE_APP_KEY` 和 `OBSERVE_APP_SECRET`。
 
-Or do it by hand: create an application and an API key at [observe.nestjs.com](https://observe.nestjs.com), and set the pair as `OBSERVE_APP_KEY` and `OBSERVE_APP_SECRET` in the environment the app runs in.
+也可以手动操作：在 [observe.nestjs.com](https://observe.nestjs.com) 创建一个应用和 API key，然后在应用运行时所在的环境中把这对值设置为 `OBSERVE_APP_KEY` 和 `OBSERVE_APP_SECRET`。
 
-The free plan needs no payment details and covers 300,000 events a month. You can also browse the [live demo](https://www.observe-demo.nestjs.com/dashboard) first - the whole dashboard over a busy service's data, with nothing to install.
+免费版无需填写支付信息，每月可覆盖 30 万条事件。你也可以先浏览[在线演示](https://www.observe-demo.nestjs.com/dashboard)——一个基于繁忙服务数据的完整仪表盘，无需安装任何东西。
 
-## Resources
+## 相关资源
 
-Check out a few resources that may come in handy when working with NestJS:
+以下资源在开发 NestJS 应用时可能会派上用场：
 
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Auto-instrument your application with [NestJS Observe](https://observe.nestjs.com). Distributed tracing, metrics, and logging made easy. Error tracking and performance monitoring for your NestJS applications.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
+- 访问 [NestJS 文档](https://docs.nestjs.com) 进一步了解该框架。
+- 如有问题或需要支持，请加入我们的 [Discord 频道](https://discord.gg/G7Qnnhy)。
+- 想深入学习并获得更多实践经验，可以看看我们的官方视频[课程](https://courses.nestjs.com/)。
+- 借助 [NestJS Mau](https://mau.nestjs.com)，只需点击几下即可把应用部署到 AWS。
+- 使用 [NestJS Observe](https://observe.nestjs.com) 为应用自动埋点。分布式追踪、指标和日志，一站式搞定；为你的 NestJS 应用提供错误追踪和性能监控。
+- 使用 [NestJS Devtools](https://devtools.nestjs.com) 实时可视化应用依赖图，并与 NestJS 应用交互。
+- 需要项目帮助（兼职或全职）？可以了解我们的官方[企业支持](https://enterprise.nestjs.com)。
+- 想及时了解动态和更新，请在 [X](https://x.com/nestframework) 和 [LinkedIn](https://linkedin.com/company/nestjs) 上关注我们。
+- 在找工作，或有职位要发布？可以看看我们的官方[招聘板](https://jobs.nestjs.com)。
 
-## Support
+## 支持
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+Nest 是一个 MIT 许可的开源项目。得益于赞助商和优秀支持者的帮助，它才能持续发展。如果你想加入他们，请[阅读详情](https://docs.nestjs.com/support)。
 
-## Stay in touch
+## 保持联系
 
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
+- 作者 - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
+- 官网 - [https://nestjs.com](https://nestjs.com/)
 - Twitter - [@nestframework](https://twitter.com/nestframework)
 
-## License
+## 许可证
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+Nest 采用 [MIT 许可证](https://github.com/nestjs/nest/blob/master/LICENSE)。
